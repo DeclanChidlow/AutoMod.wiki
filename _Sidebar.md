@@ -1,4 +1,3 @@
-# AutoMod Wiki
 - Commands
    - Moderation
    - Configuration
