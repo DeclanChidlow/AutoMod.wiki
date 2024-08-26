@@ -1,6 +1,7 @@
-- Commands
-   - Moderation
-   - Configuration
-   - Owner
-   - Miscellaneous
-- Self Hosting
+# Commands
+## Moderation
+## Configuration
+## Owner
+## Miscellaneous
+
+# Self Hosting
