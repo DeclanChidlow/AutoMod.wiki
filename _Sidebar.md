@@ -1,7 +1,7 @@
-# Commands
-## Moderation
-## Configuration
-## Owner
-## Miscellaneous
+- **Commands**
+    - **Moderation**
+    - **Configuration**
+    - **Owner**
+    - **Miscellaneous**
 
-# Self Hosting
+- **Self Hosting**
