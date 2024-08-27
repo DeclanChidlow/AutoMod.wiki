@@ -35,4 +35,4 @@ This will copy the latest changes from GitHub to your local machine.
 `git pull`
 
 4. **Start AutoMod** \
-Start AutoMod with `docker compose up`. Assuming it runs without issues, you can stop it, and restart it to run in the background (detached mode) with `docker compose up -d`.
+Start AutoMod with `docker compose up`. Assuming it runs without issues, you can stop it, and start it in the background (detached mode) with `docker compose up -d`.
