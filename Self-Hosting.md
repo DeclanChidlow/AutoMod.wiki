@@ -1,11 +1,9 @@
-## Getting Started
-
-### Prerequisites
+## Prerequisites
 Ensure you have the following installed on your system:
 - [Git](https://git-scm.com)
 - [Docker](https://www.docker.com)
 
-### Installation
+## Installation
 1. **Clone the AutoMod repository** \
 `git clone https://github.com/DeclanChidlow/AutoMod`
 
@@ -22,7 +20,7 @@ Copy the example configuration files to create the actual configuration files:
 4. **Run it with Docker** \
 Start AutoMod with `docker compose up`. Assuming it runs without issues, you can stop it, and restart it to run in the background (detached mode) with `docker compose up -d`.
 
-### Updating
+## Updating
 
 1. **Ensure you are in the AutoMod directory** \
 `cd AutoMod`
