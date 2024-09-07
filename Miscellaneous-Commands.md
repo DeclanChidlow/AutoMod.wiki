@@ -5,15 +5,10 @@ Displays instructions for using the bot's commands.
 
 Usage: `/help (category/command)`
 
-## Login
-Log in to the web dashboard (WIP).
+## Web
+Allows you to log in and out of the web dashboard.
 
-Usage: `/login`
-
-## Logout
-Log out of the web dashboard (WIP).
-
-Usage: `/logout`
+Usage: `/web (command)`
 
 ## Ping
 Checks how long it takes AutoMod to respond.
