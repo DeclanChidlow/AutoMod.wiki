@@ -18,20 +18,10 @@ Kicks a user from the server. Providing a reason is optional.
 
 Usage: `/kick [user] (reason)`
 
-## Votekick
-Allow trusted users to vote kick users.
-
-Usage: `/votekick [user]`
-
 ## Nick
 Manage a user's nickname.
 
 Usage: `/nick [user] (nickname)`
-
-## Purge
-Delete messages in bulk.
-
-Usage: `/purge [number] (user)`
 
 ## Timeout
 Set a timeout on a user.
@@ -43,7 +33,7 @@ Adds an infraction to a user's record.
 
 Usage: `/warn [user] (reason)`
 
-## Warns
-Shows a user's infractions.
+## Infractions
+Shows a user's infractions. Using the command without specifying a user will return a list of the users with the most infractions.
 
-Usage: `/warns [user]`
+Usage: `/infractions (user)`
