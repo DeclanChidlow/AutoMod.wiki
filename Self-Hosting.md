@@ -17,7 +17,10 @@ Copy the example configuration files to create the actual configuration files:
 
     You will need to edit `.env` to populate it with the relevant details. While the default `compose.yml` will work out of the box in most situations, you might need to tweak it depending on your specific configuration.
 
-4. **Run it with Docker** \
+4. **Build AutoMod** \
+`docker compose build`
+
+5. **Run it with Docker** \
 Start AutoMod with `docker compose up`. Assuming it runs without issues, you can stop it, and restart it to run in the background (detached mode) with `docker compose up -d`.
 
 ## Updating
@@ -32,5 +35,8 @@ Start AutoMod with `docker compose up`. Assuming it runs without issues, you can
 This will copy the latest changes from GitHub to your local machine.
 `git pull`
 
-4. **Start AutoMod** \
+4. **Build AutoMod** \
+`docker compose build`
+
+5. **Start AutoMod** \
 Start AutoMod with `docker compose up`. Assuming it runs without issues, you can stop it, and start it in the background (detached mode) with `docker compose up -d`.
