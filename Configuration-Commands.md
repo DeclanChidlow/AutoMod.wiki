@@ -68,7 +68,7 @@ Sets a channel to log message updates, such as a message being edited or deleted
 - **Mod Action**\
 Sets a channel to log moderation actions, such as a user being kicked or banned.
 
-  Usage: `/log messageupdate [channel]`
+  Usage: `/log modaction [channel]`
 
 ## Moderator
 Allow users to moderate other users.
